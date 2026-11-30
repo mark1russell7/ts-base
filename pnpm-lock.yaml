@@ -202,8 +202,8 @@ importers:
         specifier: ^0.5.0
         version: 0.5.28
       '@mark1russell7/conventions':
-        specifier: ^0.58.0
-        version: 0.58.0
+        specifier: ^0.59.0
+        version: 0.59.0
       '@types/node':
         specifier: ^25.0.2
         version: 25.9.12
@@ -355,11 +355,6 @@ packages:
   '@mark1russell7/code-shape@0.0.2':
     resolution: {integrity: sha512-gUZF7TJ4cQRvh4V3jQNSIzRNzMpGcI8u9MdfGbrR7rE7pkiOB+xbM45b3EWwK0YXu2FQpDEHUx/JjIQIMDOIXg==}
     engines: {node: '>=22'}
-
-  '@mark1russell7/conventions@0.58.0':
-    resolution: {integrity: sha512-+ZAroFxz2TfiR2KPFfrx7RJCa++vuqpEPoMlZzjZwy9pgpycSiP1QK8rrTZ5VkwOsf0L8y1FQu0XacxHv+IWpw==}
-    engines: {node: '>=22'}
-    hasBin: true
 
   '@mark1russell7/conventions@0.59.0':
     resolution: {integrity: sha512-LYn7CDE8P0mMyrc+sx1gnTiHKEdOCLcSrQ7YjfILhaltlZeZflDCazjgX2y9WrtruftRK3EUdqtfNgbJCN/uoQ==}
@@ -1031,12 +1026,6 @@ snapshots:
       '@mark1russell7/conventions': 0.59.0
 
   '@mark1russell7/code-shape@0.0.2': {}
-
-  '@mark1russell7/conventions@0.58.0':
-    dependencies:
-      '@mark1russell7/code-shape': 0.0.2
-      '@mark1russell7/text': 0.0.28
-      yaml: 2.9.1
 
   '@mark1russell7/conventions@0.59.0':
     dependencies:
