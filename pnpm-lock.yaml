@@ -200,10 +200,10 @@ importers:
         version: 3.1.0
       '@mark1russell7/api-report':
         specifier: ^0.5.0
-        version: 0.5.30
+        version: 0.5.33
       '@mark1russell7/conventions':
-        specifier: ^0.61.1
-        version: 0.61.1
+        specifier: ^0.64.0
+        version: 0.64.0
       '@types/node':
         specifier: ^26.0.0
         version: 26.6.11
@@ -347,8 +347,8 @@ packages:
     resolution: {integrity: sha512-6QEf6yqFbETdwGITKq57aYoPfX/3K8XFNwsAlx0C1M7o8cb79sv1M3w+tWuWvIcSbNqrLF7OD7YpZMVVz335hQ==}
     engines: {node: '>=20.0.0'}
 
-  '@mark1russell7/api-report@0.5.30':
-    resolution: {integrity: sha512-Mn6D3ejvs1PUp/JHCTElssKHDCbWJpUtBG353dr42r11BK/qTu2S2OhXNjY8DuEnDxWxa0kmvIF763d4twBpSQ==}
+  '@mark1russell7/api-report@0.5.33':
+    resolution: {integrity: sha512-sKhOjKpOUH9FLblmTmv+6FKNbbvVc1cum7T4kLttgtIt12oVyibg7dNz90rMhxBcRbLYXRjeyg8a8yw1Ad1T3A==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -356,8 +356,8 @@ packages:
     resolution: {integrity: sha512-gUZF7TJ4cQRvh4V3jQNSIzRNzMpGcI8u9MdfGbrR7rE7pkiOB+xbM45b3EWwK0YXu2FQpDEHUx/JjIQIMDOIXg==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/conventions@0.61.1':
-    resolution: {integrity: sha512-B8W9qFzJ3xHmTgpEwwI05AHahZirJFZ9ey78mED4Wvl3EuV49z9u6r/HiVXUdyD6pd+4HdCQZwtA0Ym3orkgwA==}
+  '@mark1russell7/conventions@0.64.0':
+    resolution: {integrity: sha512-xcXNmf0BR3pv6CXUgItpW+lJ6Fm8biGnqQI1t+csJjESRNi2O9tqDuKeyiBPvW4FxXOlRbgG8VTg9wMznR1fIw==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -374,8 +374,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  '@mark1russell7/text@0.0.29':
-    resolution: {integrity: sha512-LM1uVuIOSrGd2oOOJ2gOMHNX5DbLc7PRqyH5eT93Na26thdNyTb7nQ3RhB6N0WuhcdmFDvlMGF2rDWQ/3uLowg==}
+  '@mark1russell7/text@0.0.32':
+    resolution: {integrity: sha512-4y7tHHvGDLDIOlhBj+WY0c0PuIPemCiE0wC4bTdjMokrXLHAt69urBLzodHNPOrMUu++fH+0n1o4BITgs3GpNg==}
     engines: {node: '>=22.12'}
 
   '@oxc-project/types@0.160.0':
@@ -1021,16 +1021,16 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@mark1russell7/api-report@0.5.30':
+  '@mark1russell7/api-report@0.5.33':
     dependencies:
-      '@mark1russell7/conventions': 0.61.1
+      '@mark1russell7/conventions': 0.64.0
 
   '@mark1russell7/code-shape@0.0.2': {}
 
-  '@mark1russell7/conventions@0.61.1':
+  '@mark1russell7/conventions@0.64.0':
     dependencies:
       '@mark1russell7/code-shape': 0.0.2
-      '@mark1russell7/text': 0.0.29
+      '@mark1russell7/text': 0.0.32
       yaml: 2.9.1
 
   '@mark1russell7/rigor-generators@0.2.9': {}
@@ -1043,7 +1043,7 @@ snapshots:
     dependencies:
       '@mark1russell7/rigor-statistics': 0.2.36
 
-  '@mark1russell7/text@0.0.29': {}
+  '@mark1russell7/text@0.0.32': {}
 
   '@oxc-project/types@0.160.0': {}
 
