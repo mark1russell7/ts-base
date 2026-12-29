@@ -6,18 +6,18 @@
 
 ## . (dist/index.d.ts): names
 
-type ConfigType: dist/templates.d.ts#ConfigType
-type MergeOptions: dist/merge.d.ts#MergeOptions
-type PackageJson: dist/schema.d.ts#PackageJson
-PackageJsonSchema: dist/schema.d.ts#PackageJsonSchema
-type Tsconfig: dist/schema.d.ts#Tsconfig
-TsconfigSchema: dist/schema.d.ts#TsconfigSchema
-createPackageTemplate: dist/templates.d.ts#createPackageTemplate
-createTsconfigTemplate: dist/templates.d.ts#createTsconfigTemplate
-getErrors: dist/schema.d.ts#getErrors
-merge: dist/merge.d.ts#merge
-tsconfigConfigs: dist/templates.d.ts#tsconfigConfigs
-validate: dist/schema.d.ts#validate
+type ConfigType: .#ConfigType
+type MergeOptions: .#MergeOptions
+type PackageJson: .#PackageJson
+PackageJsonSchema: .#PackageJsonSchema
+type Tsconfig: .#Tsconfig
+TsconfigSchema: .#TsconfigSchema
+createPackageTemplate: .#createPackageTemplate
+createTsconfigTemplate: .#createTsconfigTemplate
+getErrors: .#getErrors
+merge: .#merge
+tsconfigConfigs: .#tsconfigConfigs
+validate: .#validate
 
 ## ./tsconfig/*.json: no declaration pattern for ./tsconfig/*.json
 
@@ -35,18 +35,18 @@ ts-base: ./dist/cli.js
 
 ## Declarations
 
-### dist/merge.d.ts#MergeOptions
+### .#ConfigType
+export type ConfigType = keyof typeof tsconfigConfigs;
+
+### .#MergeOptions
 export interface MergeOptions {
     overwrite?: boolean;
 }
 
-### dist/merge.d.ts#merge
-export declare function merge<T extends object>(existing: Partial<T>, template: T, options?: MergeOptions): T;
-
-### dist/schema.d.ts#PackageJson
+### .#PackageJson
 export type PackageJson = Static<typeof PackageJsonSchema>;
 
-### dist/schema.d.ts#PackageJsonSchema
+### .#PackageJsonSchema
 export declare const PackageJsonSchema: import("@sinclair/typebox").TObject<{
     $schema: import("@sinclair/typebox").TOptional<import("@sinclair/typebox").TString>;
     name: import("@sinclair/typebox").TString;
@@ -91,10 +91,10 @@ export declare const PackageJsonSchema: import("@sinclair/typebox").TObject<{
     }>;
 }>;
 
-### dist/schema.d.ts#Tsconfig
+### .#Tsconfig
 export type Tsconfig = Static<typeof TsconfigSchema>;
 
-### dist/schema.d.ts#TsconfigSchema
+### .#TsconfigSchema
 export declare const TsconfigSchema: import("@sinclair/typebox").TObject<{
     $schema: import("@sinclair/typebox").TOptional<import("@sinclair/typebox").TString>;
     extends: import("@sinclair/typebox").TString;
@@ -103,22 +103,19 @@ export declare const TsconfigSchema: import("@sinclair/typebox").TObject<{
     exclude: import("@sinclair/typebox").TOptional<import("@sinclair/typebox").TArray<import("@sinclair/typebox").TString>>;
 }>;
 
-### dist/schema.d.ts#getErrors
-export declare function getErrors(schema: ReturnType<typeof Type.Object>, value: unknown): string[];
-
-### dist/schema.d.ts#validate
-export declare function validate<T>(schema: ReturnType<typeof Type.Object>, value: unknown): value is T;
-
-### dist/templates.d.ts#ConfigType
-export type ConfigType = keyof typeof tsconfigConfigs;
-
-### dist/templates.d.ts#createPackageTemplate
+### .#createPackageTemplate
 export declare function createPackageTemplate(name: string, shortName: string): PackageJson;
 
-### dist/templates.d.ts#createTsconfigTemplate
+### .#createTsconfigTemplate
 export declare function createTsconfigTemplate(config: ConfigType): Tsconfig;
 
-### dist/templates.d.ts#tsconfigConfigs
+### .#getErrors
+export declare function getErrors(schema: ReturnType<typeof Type.Object>, value: unknown): string[];
+
+### .#merge
+export declare function merge<T extends object>(existing: Partial<T>, template: T, options?: MergeOptions): T;
+
+### .#tsconfigConfigs
 export declare const tsconfigConfigs: {
     readonly esm: "@mark1russell7/ts-base/tsconfig/esm.lib.json";
     readonly cjs: "@mark1russell7/ts-base/tsconfig/commonjs.lib.json";
@@ -126,3 +123,6 @@ export declare const tsconfigConfigs: {
     readonly frontend: "@mark1russell7/ts-base/tsconfig/frontend.json";
     readonly browser: "@mark1russell7/ts-base/tsconfig/frontend.json";
 };
+
+### .#validate
+export declare function validate<T>(schema: ReturnType<typeof Type.Object>, value: unknown): value is T;
