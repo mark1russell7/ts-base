@@ -44,7 +44,7 @@
   },
   "dependencies": {
     "@sinclair/typebox": "^0.34.0",
-    "deepmerge-ts": "^8.0.2",
+    "deepmerge-ts": "^9.0.0",
     "typescript": "^5.9.3"
   },
   "keywords": [
